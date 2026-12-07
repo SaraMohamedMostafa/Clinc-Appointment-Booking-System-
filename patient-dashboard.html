@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard - MediCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Top Header -->
+    <header class="dashboard-header">
+
+        <h2>MediCare Clinic</h2>
+
+        <button id="logoutBtn" class="logout-btn">
+            Logout
+        </button>
+
+    </header>
+
+
+    <main class="dashboard-container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <h1 id="welcomeName">Welcome!</h1>
+
+            <p>Manage your health appointments easily.</p>
+
+        </section>
+
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <h3>Upcoming Appointments</h3>
+
+                <p id="upcomingCount">0</p>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <h3>Previous Appointments</h3>
+
+                <p id="previousCount">0</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Patient Profile -->
+        <section class="dashboard-section">
+
+            <div class="section-header">
+
+                <h2>My Profile</h2>
+
+                <button id="editBtn" class="edit-btn">
+                    Edit Profile
+                </button>
+
+            </div>
+
+
+            <!-- Profile Information -->
+            <div id="profileInfo">
+
+                <p><strong>Name:</strong>
+                    <span id="patientName"></span>
+                </p>
+
+                <p><strong>Email:</strong>
+                    <span id="patientEmail"></span>
+                </p>
+
+                <p><strong>Account Type:</strong> Patient</p>
+
+            </div>
+
+
+            <!-- Edit Profile Form -->
+            <form id="editProfileForm" class="hidden">
+
+                <label for="editName">Full Name</label>
+
+                <input type="text" id="editName" required>
+
+                <label for="editEmail">Email Address</label>
+
+                <input type="email" id="editEmail" required>
+
+                <button type="submit" class="main-btn">
+                    Save Changes
+                </button>
+
+                <button type="button" id="cancelEdit"
+                    class="cancel-btn">
+                    Cancel
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Upcoming Appointments -->
+        <section class="dashboard-section">
+
+            <h2>Upcoming Appointments</h2>
+
+            <div id="appointmentsList">
+
+                <p class="empty-message">
+                    You have no upcoming appointments.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Navigation -->
+        <section class="dashboard-section">
+
+            <h2>Quick Links</h2>
+
+            <div class="quick-links">
+
+                <a href="doctors.html">Browse Doctors</a>
+
+                <a href="my-appointments.html">
+                    My Appointments
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="dashboard-footer">
+
+        @ 2026 MediCare Clinic
+
+    </footer>
+
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

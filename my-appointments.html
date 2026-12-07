@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments - Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h2>Clinic Appointment System</h2>
+        <button onclick="goToDashboard()">Back to Dashboard</button>
+    </header>
+
+    <main class="appointments-container">
+
+        <h1>My Appointments</h1>
+
+        <section class="appointments-section">
+            <h2>Upcoming Appointments</h2>
+            <div id="upcomingAppointments">
+                <p>Loading appointments...</p>
+            </div>
+        </section>
+
+        <section class="appointments-section">
+            <h2>Appointment History</h2>
+            <div id="appointmentHistory">
+                <p>No previous appointments.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="appointments.js"></script>
+</body>
+</html>

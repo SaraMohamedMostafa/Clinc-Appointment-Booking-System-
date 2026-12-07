@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Details - Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h2>Clinic Appointment System</h2>
+        <button onclick="goToDoctors()">Back to Doctors</button>
+    </header>
+
+    <main class="booking-container">
+
+        <h1>Doctor Details</h1>
+
+        <div id="doctorDetails" class="doctor-details-card">
+            <!-- Doctor information will appear here -->
+        </div>
+
+        <section class="booking-section">
+            <h2>Book an Appointment</h2>
+
+            <label for="appointmentDate">Choose Date:</label>
+            <input type="date" id="appointmentDate">
+
+            <h3>Available Time Slots</h3>
+            <div id="timeSlots" class="time-slots">
+                <p>Please choose a date first.</p>
+            </div>
+
+            <button id="bookButton" onclick="bookAppointment()" disabled>
+                Confirm Booking
+            </button>
+
+            <p id="bookingMessage"></p>
+        </section>
+
+    </main>
+
+    <script src="booking.js"></script>
+</body>
+</html>

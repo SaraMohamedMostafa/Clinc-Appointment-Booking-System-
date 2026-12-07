@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h2>Clinic Appointment System</h2>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <main class="admin-container">
+
+        <h1>Admin Dashboard</h1>
+        <p>Manage doctors and appointment records.</p>
+
+        <!-- Appointment Management -->
+        <section class="admin-section">
+            <h2>Manage Appointments</h2>
+
+            <div id="appointmentsList">
+                <p>Loading appointments...</p>
+            </div>
+        </section>
+
+        <!-- Doctor Management -->
+        <section class="admin-section">
+            <h2>Manage Doctors</h2>
+
+            <form id="addDoctorForm">
+
+                <label for="doctorNameInput">Doctor Name</label>
+                <input type="text" id="doctorNameInput"
+                       placeholder="Enter doctor name" required>
+
+                <label for="doctorEmailInput">Email</label>
+                <input type="email" id="doctorEmailInput"
+                       placeholder="Enter doctor email" required>
+
+                <label for="doctorPhoneInput">Phone</label>
+                <input type="text" id="doctorPhoneInput"
+                       placeholder="Enter phone number" required>
+
+                <label for="doctorSpecialtyInput">Specialty</label>
+                <input type="text" id="doctorSpecialtyInput"
+                       placeholder="Enter specialty" required>
+
+                <label for="doctorExperienceInput">Experience</label>
+                <input type="text" id="doctorExperienceInput"
+                       placeholder="Example: 5 Years" required>
+
+                <button type="submit">Add Doctor</button>
+
+                <p id="doctorMessage"></p>
+
+            </form>
+
+            <h3>Doctors List</h3>
+
+            <div id="doctorsList">
+                <p>Loading doctors...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

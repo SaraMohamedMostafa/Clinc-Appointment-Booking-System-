@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h2>Clinic Appointment System</h2>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <main class="doctor-dashboard-container">
+
+        <h1>Doctor Dashboard</h1>
+
+        <div class="doctor-welcome">
+            <h2 id="doctorName">Welcome, Doctor</h2>
+            <p id="doctorSpecialty"></p>
+        </div>
+
+        <section class="daily-schedule">
+            <h2>Daily Schedule</h2>
+
+            <label for="scheduleDate">Choose Date:</label>
+            <input type="date" id="scheduleDate">
+
+            <h3>Appointments</h3>
+
+            <div id="scheduleList">
+                <p>Loading appointments...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="doctor-dashboard.js"></script>
+</body>
+</html>

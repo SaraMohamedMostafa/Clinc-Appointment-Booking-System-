@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Doctors - MediCare Clinic</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Header -->
+    <header class="dashboard-header">
+
+        <h2>MediCare Clinic</h2>
+
+        <button class="logout-btn" id="backBtn">
+            Dashboard
+        </button>
+
+    </header>
+
+
+    <main class="doctors-container">
+
+        <!-- Page Title -->
+        <section class="doctors-title">
+
+            <h1>Find Your Doctor</h1>
+
+            <p>Choose the right doctor for your health.</p>
+
+        </section>
+
+
+        <!-- Search and Filter -->
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search doctor by name..."
+            >
+
+            <select id="specialtyFilter">
+
+                <option value="All">All Specialties</option>
+
+                <option value="Cardiology">Cardiology</option>
+
+                <option value="Dentistry">Dentistry</option>
+
+                <option value="Dermatology">Dermatology</option>
+
+                <option value="Pediatrics">Pediatrics</option>
+
+                <option value="Ophthalmology">Ophthalmology</option>
+
+            </select>
+
+        </section>
+
+
+        <!-- Doctors List -->
+        <section>
+
+            <h2 class="doctors-heading">Available Doctors</h2>
+
+            <div id="doctorsList" class="doctors-grid">
+
+                <!-- Doctor Cards will be added using JavaScript -->
+
+            </div>
+
+            <p id="noResults" class="empty-message hidden">
+                No doctors found.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="dashboard-footer">
+        © 2026 MediCare Clinic
+    </footer>
+
+
+    <script src="doctors.js"></script>
+
+</body>
+</html>
